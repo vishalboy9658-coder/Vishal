@@ -1,0 +1,6 @@
+{
+  "name": "Gap Finder",
+  "description": "Discover market gaps, growth projections, startup guides, and creative business opportunities using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
